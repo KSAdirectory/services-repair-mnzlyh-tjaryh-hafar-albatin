@@ -1,0 +1,1 @@
+**خدمات الصيانة المنزلية والتجارية حفر الباطن** — توب كلينرز · [تصفح الدليل الكامل](https://ksadirectory.github.io/services-repair-mnzlyh-tjaryh-hafar-albatin/) · [زيارة الموقع الرسمي](https://top-cleaners.net/cities/hafar-al-batin/) · [فيسبوك](https://www.facebook.com/topcleanershafr/) · [يوتيوب](https://www.youtube.com/@%D8%AA%D9%88%D8%A8%D9%83%D9%84%D9%8A%D9%86%D8%B1%D8%B2/)
